@@ -1,0 +1,6 @@
+{
+  "name": "Mizuno Sport",
+  "description": "Mizuno professional sport poyabzallari do'koni va aqlli AI tavsiyalar tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
